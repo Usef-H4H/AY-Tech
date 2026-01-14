@@ -1,0 +1,140 @@
+.footer {
+  width: 100%;
+  background: var(--premium-dark);
+  padding: 4rem 2rem 2rem;
+  position: relative;
+  color: var(--text-light);
+
+  /* Golden top border glow */
+  border-top: 1px solid rgba(255, 209, 84, 0.1);
+  box-shadow: 0 -2px 15px rgba(255, 193, 67, 0.08);
+
+  /* Floating gold particles */
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    // background: url("https://i.ibb.co/dMC7GJQ/gold-dust.png") center/cover repeat;
+    opacity: 0.05;
+    pointer-events: none;
+  }
+
+  .footer__container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 3rem;
+    max-width: 1300px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 5;
+  }
+
+  /* Logo */
+  .footer__logo .footer-logo-box {
+    width: 120px;
+    height: 120px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 2px solid rgba(255, 204, 102, 0.2);
+    background: rgba(255, 255, 255, 0.61);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s ease;
+
+    img {
+      width: 130%;
+    }
+
+    &:hover {
+      transform: translateY(-6px) scale(1.06);
+      box-shadow: 0 0 25px rgba(255, 190, 60, 0.3);
+      border-color: var(--gold);
+    }
+  }
+
+  .footer__desc {
+    margin-top: 1rem;
+    max-width: 240px;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* Titles */
+  .footer__title {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, var(--gold), var(--warm-gold));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Links */
+  .footer__links,
+  .footer__contact {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin-bottom: 0.6rem;
+      font-size: 1rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: 0.3s ease;
+
+      a {
+        color: var(--text-muted);
+        text-decoration: none;
+        transition: 0.3s ease;
+      }
+
+      &:hover,
+      a:hover {
+        color: var(--gold);
+        transform: translateX(4px);
+      }
+    }
+  }
+
+  /* Social icons */
+  .footer__social {
+    margin-top: 1.3rem;
+    display: flex;
+    gap: 1rem;
+
+    a {
+      font-size: 1.6rem;
+      color: var(--text-muted);
+      transition: 0.3s;
+
+      &:hover {
+        color: var(--gold);
+        transform: scale(1.2);
+        text-shadow: 0 0 10px rgba(255, 195, 67, 0.4);
+      }
+    }
+  }
+
+  /* Bottom */
+  .footer__bottom {
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #888aab;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .footer {
+    padding: 3rem 1.5rem 1.5rem;
+  }
+}

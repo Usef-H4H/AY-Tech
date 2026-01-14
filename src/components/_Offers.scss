@@ -1,0 +1,285 @@
+.packs-section {
+    width: 100%;
+    padding: 6rem 2rem;
+    background: linear-gradient(180deg, rgba(6, 8, 15, 0.95), rgba(10, 12, 20, 0.98));
+    color: var(--text-light);
+    position: relative;
+    overflow: visible;
+
+    .packs-inner {
+        max-width: 1300px;
+        margin: 0 auto;
+    }
+
+    .packs-head {
+        text-align: center;
+        margin-bottom: 3rem;
+
+        .packs-title {
+            font-size: 2.6rem;
+            font-weight: 900;
+            background: linear-gradient(90deg, var(--gold), var(--warm-gold));
+            -webkit-background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 18px rgba(245, 183, 58, 0.12);
+            margin-bottom: 0.6rem;
+        }
+
+        .packs-sub {
+            color: var(--text-muted);
+            max-width: 780px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+    }
+
+    .packs-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.8rem;
+        align-items: stretch;
+
+        @media (max-width: 1100px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 620px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .pack-card {
+        position: relative;
+        min-height: 480px;
+        border-radius: 18px;
+        overflow: visible;
+
+        .pack-card-inner {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 35px rgba(2, 6, 23, 0.6);
+            transform-style: preserve-3d;
+            transition: box-shadow 0.35s ease, transform 0.35s ease, border-color 0.35s ease;
+        }
+
+        &:hover .pack-card-inner {
+            box-shadow: 0 22px 65px rgba(245, 183, 58, 0.12);
+            border-color: rgba(245, 183, 58, 0.12);
+        }
+
+        .pack-badge {
+            position: absolute;
+            top: -14px;
+            right: 12px;
+            z-index: 8;
+            font-weight: 800;
+            font-size: 12px;
+            padding: 8px 10px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, rgba(245, 183, 58, 0.12), rgba(237, 143, 40, 0.08));
+            color: var(--gold);
+            border: 1px solid rgba(245, 183, 58, 0.14);
+            box-shadow: 0 6px 18px rgba(245, 183, 58, 0.06);
+            text-transform: uppercase;
+        }
+
+        .badge-epic {
+            background: linear-gradient(90deg, rgba(245, 183, 58, 0.18), rgba(237, 143, 40, 0.12));
+            color: #0d0d0d;
+        }
+
+        .pack-icon-wrap {
+            display: flex;
+            justify-content: center;
+            margin-top: -28px;
+            margin-bottom: 0.6rem;
+            position: relative;
+            z-index: 6;
+        }
+
+        .pack-icon {
+            width: 86px;
+            height: 86px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+            color: var(--gold);
+            font-size: 20px;
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+
+        .icon-svg {
+            width: 48px;
+            height: 48px;
+            fill: currentColor;
+            opacity: 0.98;
+        }
+
+        .pack-body {
+            padding-top: 0.6rem;
+            display: flex;
+            flex-direction: column;
+            height: calc(100% - 2.6rem);
+            justify-content: space-between;
+        }
+
+        .pack-header {
+            text-align: center;
+            margin-bottom: 0.6rem;
+        }
+
+        .pack-title {
+            font-size: 1.2rem;
+            font-weight: 900;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, var(--gold), var(--warm-gold));
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .pack-subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-top: 6px;
+        }
+
+        .pack-features {
+            margin: 0.8rem 0;
+            padding: 0;
+            list-style: none;
+            color: var(--text-muted);
+
+            li {
+                display: flex;
+                gap: 0.8rem;
+                align-items: flex-start;
+                margin-bottom: 0.6rem;
+                font-size: 0.95rem;
+
+                .dot {
+                    width: 10px;
+                    height: 10px;
+                    border-radius: 50%;
+                    margin-top: 6px;
+                    flex: 0 0 10px;
+                    background: linear-gradient(90deg, var(--gold), var(--warm-gold));
+                }
+            }
+        }
+
+        .pack-meta {
+            display: flex;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+            margin-bottom: 0.75rem;
+
+            .meta-chip {
+                background: rgba(255, 255, 255, 0.02);
+                border: 1px solid rgba(255, 255, 255, 0.03);
+                padding: 6px 10px;
+                border-radius: 999px;
+                font-size: 0.85rem;
+                color: var(--text-muted);
+            }
+        }
+
+        .pack-price-wrap {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: auto;
+        }
+
+        .pack-price {
+            font-size: 1.6rem;
+            font-weight: 900;
+            color: var(--gold);
+        }
+
+        .pack-cta {
+            background: linear-gradient(90deg, var(--gold), var(--warm-gold));
+            color: #081126;
+            border: none;
+            padding: 0.75rem 1.2rem;
+            border-radius: 999px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            box-shadow: 0 8px 22px rgba(245, 183, 58, 0.12);
+        }
+
+        .pack-cta:focus {
+            outline: 3px solid rgba(245, 183, 58, 0.14);
+            outline-offset: 4px;
+        }
+
+        &:hover .pack-cta {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 40px rgba(245, 183, 58, 0.2);
+        }
+
+        .pack-particles {
+            position: absolute;
+            inset: 10px;
+            pointer-events: none;
+            z-index: 2;
+
+            .pp {
+                position: absolute;
+                width: 6px;
+                height: 6px;
+                border-radius: 50%;
+                background: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.95), var(--gold));
+                opacity: 0.14;
+                filter: blur(2px);
+                animation: ppFloat linear infinite;
+            }
+
+            @keyframes ppFloat {
+                0% {
+                    transform: translateY(0) translateX(0) scale(1);
+                    opacity: 0.12;
+                }
+
+                50% {
+                    transform: translateY(-16px) translateX(8px) scale(1.1);
+                    opacity: 0.6;
+                }
+
+                100% {
+                    transform: translateY(0) translateX(-8px) scale(1);
+                    opacity: 0.12;
+                }
+            }
+        }
+
+        @media(max-width:1100px) {
+            .pack-card {
+                min-height: 440px;
+            }
+        }
+
+        @media(max-width:620px) {
+            .pack-card {
+                min-height: 380px;
+
+                .pack-price-wrap {
+                    flex-direction: column;
+                    gap: 0.6rem;
+                    align-items: stretch;
+                }
+
+                .pack-price {
+                    text-align: left;
+                }
+            }
+        }
+    }
+}

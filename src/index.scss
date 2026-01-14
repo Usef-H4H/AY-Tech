@@ -1,0 +1,58 @@
+:root {
+  /* Primary Gradient Colors */
+  --royal-purple: #4B1FA3;
+  --deep-violet: #5A2FBF;
+  --indigo-blue: #2A3EBB;
+  --electric-blue: #1F6DE2;
+
+  /* Gold Accent Colors */
+  --gold-main: #F5B73A;
+  --gold-warm: #ED8F28;
+  --gold-orange: #D46A2B;
+
+  /* Text Colors */
+  --dark-navy: #0D1A3B;
+  --gold-text: #F5B73A;
+
+  /* Background Colors */
+  --dark-bg: #0A0F24;
+  --dark-bg-2: #0B102B;
+
+  /* Gradients */
+  --primary-gradient: linear-gradient(135deg, #4B1FA3, #5A2FBF, #2A3EBB, #1F6DE2);
+  --gold-gradient: linear-gradient(135deg, #F5B73A, #ED8F28, #D46A2B);
+
+  /* Glows */
+  --gold-glow: 0 0 18px rgba(245, 183, 58, 0.4);
+  --blue-glow: 0 0 20px rgba(31, 109, 226, 0.4);
+
+  /* Radius */
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 6px;
+
+  /* Transitions */
+  --transition-fast: 0.25s ease;
+  --transition-mid: 0.35s ease;
+  --transition-slow: 0.5s ease;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background-color: var(--premium-dark)
+}
+
+@import url('./components/_Navbar.scss');
+@import url('./components/_HomeSection.scss');
+@import url('./components/_AboutSection.scss');
+@import url('./components/_ServiceSection.scss');
+@import url('./components/_PortfolioSection.scss');
+@import url('./components/_LetsTalk.scss');
+@import url('./components/_FooterSection.scss');
+@import url('./components/_Offers.scss');
